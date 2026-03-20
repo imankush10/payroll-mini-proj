@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS emp (
+    eid VARCHAR(50) PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    dept VARCHAR(20) NOT NULL CHECK (dept IN ('HR', 'FINANCE', 'IT', 'SALES', 'OPERATIONS')),
+    type VARCHAR(20) NOT NULL CHECK (type IN ('SALARIED', 'HOURLY')),
+    base_salary DOUBLE PRECISION,
+    bonus DOUBLE PRECISION,
+    deductions DOUBLE PRECISION,
+    hourly_rate DOUBLE PRECISION,
+    hours_worked DOUBLE PRECISION
+);
